@@ -33,7 +33,7 @@ describe("Login Feature", function () {
         method: "POST",
         body: JSON.stringify({
           username: "admin",
-          password: "wrongpassword",
+          password: "wrongpassword.",
         }),
       }
     );
